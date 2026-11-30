@@ -1,4 +1,4 @@
-# VendID MRZ API from Python (requests). Key (first $10/month free): https://vend-id.com/sdk
+# VendID MRZ API from Python (requests). Key (first €10/month free): https://vend-id.com/sdk
 import requests
 
 with open("passport.jpg", "rb") as f:

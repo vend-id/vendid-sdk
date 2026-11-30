@@ -1,4 +1,4 @@
-// VendID MRZ API from Node 18+ (global fetch/FormData/Blob). Key (first $10/month free): https://vend-id.com/sdk
+// VendID MRZ API from Node 18+ (global fetch/FormData/Blob). Key (first €10/month free): https://vend-id.com/sdk
 import { readFileSync } from 'node:fs';
 
 const form = new FormData();

@@ -65,7 +65,7 @@ server) is only the privacy level, never the price.
 
 | Tier | What you get |
 |---|---|
-| **Free** | $10 of usage every month, no card. |
+| **Free** | €10 of usage every month, no card. |
 | **Pay as you go** | Per action: **MRZ €0.01 · chip read €0.10 · liveness €0.10**. No monthly fee. |
 | **Enterprise** | White-glove: integration help, volume pricing, and the engine running on **your own servers (any CPU or GPU)**. → https://vend-id.com/sdk |
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# VendID MRZ API — one request. Get a key (first $10/month free): https://vend-id.com/sdk
+# VendID MRZ API — one request. Get a key (first €10/month free): https://vend-id.com/sdk
 set -euo pipefail
 
 # No passport handy? Grab the ICAO specimen.
